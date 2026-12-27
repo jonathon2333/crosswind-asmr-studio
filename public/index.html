@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Crosswind Creative | ASMR Studio</title>
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="asmr.css">
+<script defer src="sounds.js"></script>
+<script defer src="panel.js"></script>
+</head>
+<body>
+<header class="top"><a class="brand" href="https://crosswindcreative.studio/"><span class="mark" aria-hidden="true">CW</span><span>Crosswind <b>LIVE</b><small>CREATIVE STUDIO</small></span></a><span class="badge"><i></i> FREE SOUNDBOARD</span><a class="backlink" href="https://crosswindcreative.studio/">Crosswind Creative</a></header>
+<main>
+<section class="hero">
+  <div><div class="eyebrow">LIVE PRODUCTION / SOUND DESK</div><h1>ASMR Studio<span>.</span></h1><p>A little calm in a noisy world. Layer soft ambience, trigger gentle textures, and take a quiet moment with your audience.</p></div>
+  <div class="hero-note"><span class="signal-dot"></span><b>LOCAL AUDIO</b><small>No microphone, recording, upload or broadcast access.</small></div>
+</section>
+<section class="mix panel" aria-labelledby="mix-title">
+  <div class="mix-head"><div><div class="eyebrow">01 / OUTPUT</div><h2 id="mix-title">Master mixer</h2></div><div id="state" class="state" role="status">Ready · silent</div></div>
+  <div class="master"><label for="master-volume">Master level <output id="master-number">25%</output></label><input id="master-volume" type="range" min="0" max="100" value="25"><div class="meter" aria-hidden="true"><div id="meter-fill"></div></div><small id="meter-label">Output meter · silent</small></div>
+  <div class="master-buttons"><button type="button" id="mute" aria-pressed="false">Mute output</button><button type="button" id="stop-all" class="stop">STOP ALL <kbd>Esc</kbd></button></div>
+  <p class="small">Start quiet. Use headphones, then confirm your stream audio meter before you go live.</p>
+</section>
+<section class="panel presets" aria-labelledby="presets-title"><div><div class="eyebrow">02 / SCENES</div><h2 id="presets-title">One-touch ambience</h2><p class="small">A preset replaces the current loops; it never starts on page load.</p></div><div class="preset-buttons"><button data-preset="rain" type="button">Rainy window</button><button data-preset="stream" type="button">Quiet creek</button><button data-preset="wind" type="button">Evening breeze</button><button data-preset="ocean" type="button">Ocean shore</button><button data-preset="fire" type="button">Cozy hearth</button><button data-preset="clear" type="button">Clear loops</button></div></section>
+<section class="panel sound-panel" aria-labelledby="loops-title"><div class="head"><div><div class="eyebrow">03 / LAYERS</div><h2 id="loops-title">Continuous ambience</h2></div><span class="pill">TOGGLE ON / OFF</span></div><div class="pads" id="loops"></div></section>
+<section class="panel sound-panel" aria-labelledby="shots-title"><div class="head"><div><div class="eyebrow">04 / TEXTURES</div><h2 id="shots-title">One-shot sound pads</h2></div><span class="pill">TAP TO PLAY</span></div><div class="pads" id="shots"></div></section>
+<section class="panel route" aria-labelledby="route-title"><div><div class="eyebrow">05 / LIVE SETUP</div><h2 id="route-title">Get sound into your LIVE</h2></div><ol><li>Open this soundboard in your browser on the computer running TikTok LIVE Studio.</li><li>Use headphones so the effects are not re-captured by your microphone.</li><li>Check the Studio audio mixer for your browser or desktop audio source. Add or enable it only if available; watch the meter while a pad plays.</li><li>Keep your microphone in its own channel. Test the balance locally, then start LIVE manually when ready.</li></ol><p class="small">This room generates original synthetic sound effects, not licensed tracks or recorded objects. It does not connect directly to TikTok or change your audio routing. Keyboard 1–9, 0 and Q–Y follow each pad's shortcut label when you aren't editing a slider; Escape stops all soundboard effects.</p></section>
+</main>
+<footer>Crosswind Creative · Free browser soundboard · Audio generated locally · No account access</footer>
+</body></html>
